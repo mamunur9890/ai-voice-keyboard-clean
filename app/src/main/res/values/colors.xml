@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="surface_canvas">#F6F8FA</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="border_subtle">#E2E8F0</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+
+    <color name="accent_primary">#0F766E</color>
+    <color name="accent_primary_pressed">#115E59</color>
+    <color name="mic_listening">#DC2626</color>
+    <color name="status_ok">#15803D</color>
+    <color name="status_warn">#B45309</color>
+
+    <color name="keyboard_bg">#0F172A</color>
+    <color name="keyboard_surface">#1E293B</color>
+    <color name="keyboard_key_bg">#334155</color>
+    <color name="keyboard_text">#F8FAFC</color>
+    <color name="keyboard_text_muted">#CBD5E1</color>
+</resources>

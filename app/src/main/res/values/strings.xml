@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Voice Keyboard</string>
+    <string name="ime_name">AI Voice Keyboard</string>
+    <string name="main_subtitle">Configure your Gemini API key, microphone access, and Android input method.</string>
+
+    <string name="section_api_key">Gemini API Key</string>
+    <string name="api_key_helper">Saved locally on this device in SharedPreferences ("AIKeyboardPrefs" / "GEMINI_API_KEY").</string>
+    <string name="hint_gemini_api_key">Enter Gemini API key</string>
+    <string name="btn_save_key">Save Key</string>
+    <string name="btn_clear_key">Clear</string>
+    <string name="status_key_saved">API key saved locally on this device.</string>
+    <string name="status_key_missing">No API key saved. REFINE and TRANSLATE will fall back to raw speech text.</string>
+
+    <string name="section_setup">Microphone &amp; Keyboard Setup</string>
+    <string name="btn_request_mic_permission">Request Microphone Permission</string>
+    <string name="btn_open_ime_settings">Open Input Method Settings</string>
+    <string name="btn_choose_keyboard">Switch Active Keyboard</string>
+
+    <string name="status_mic_granted">Microphone permission granted (RECORD_AUDIO).</string>
+    <string name="status_mic_missing">Microphone permission is required for voice typing.</string>
+    <string name="status_ime_enabled">AI Voice Keyboard is enabled in system settings.</string>
+    <string name="status_ime_disabled">AI Voice Keyboard is not enabled yet. Open Input Method Settings to turn it on.</string>
+
+    <string name="toast_key_saved">Gemini API key saved</string>
+    <string name="toast_key_cleared">Gemini API key cleared</string>
+    <string name="toast_permission_granted">Microphone permission granted</string>
+    <string name="toast_permission_denied">Microphone permission denied</string>
+    <string name="toast_permission_already_granted">Microphone permission is already granted</string>
+
+    <string name="mode_normal">NORMAL</string>
+    <string name="mode_refine">REFINE</string>
+    <string name="mode_translate">TRANSLATE</string>
+    <string name="key_space">Space</string>
+    <string name="key_enter">Enter</string>
+    <string name="cd_mic_button">Start or stop voice typing</string>
+    <string name="cd_backspace_button">Delete character</string>
+
+    <string name="status_ready_normal">Ready · bn-BD · Normal dictation</string>
+    <string name="status_ready_refine">Ready · bn-BD · Gemini Bangla refine</string>
+    <string name="status_ready_translate">Ready · bn-BD · Gemini Bangla to English</string>
+    <string name="status_listening">Listening (bn-BD)…</string>
+    <string name="status_hearing_speech">Hearing speech…</string>
+    <string name="status_finalizing">Finalizing speech…</string>
+    <string name="status_refining">Refining Bangla with Gemini…</string>
+    <string name="status_translating">Translating to English with Gemini…</string>
+    <string name="status_committed_normal">Inserted raw text</string>
+    <string name="status_committed_refined">Inserted refined Bangla</string>
+    <string name="status_committed_translated">Inserted English translation</string>
+    <string name="status_no_key_fallback">No API key set — inserted original text</string>
+    <string name="status_fallback_committed">API unavailable — inserted original text</string>
+    <string name="status_no_speech">No speech detected — tap mic to retry</string>
+    <string name="status_mic_permission_needed">Open AI Voice Keyboard app to grant RECORD_AUDIO</string>
+    <string name="status_speech_unavailable">Speech recognition service unavailable on this device</string>
+
+    <string name="subtype_bangla_voice">Bangla Voice (bn-BD)</string>
+    <string name="subtype_english_translate">Bangla to English Voice</string>
+</resources>
